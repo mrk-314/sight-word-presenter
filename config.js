@@ -12,7 +12,7 @@ window.SIGHT_WORD_CONFIG = {
     advance: "manual",   // manual or auto
     seconds: 3,
     theme: "white",      // white, black or cream
-    font: "Verdana",
+    font: "Lexend",
     fontWeight: "400",   // 400 regular, 700 bold
     spacing: 0,          // 0.05 = 5% letter spacing
     size: 80,
