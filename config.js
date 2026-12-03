@@ -8,7 +8,7 @@ window.SIGHT_WORD_CONFIG = {
   defaults: {
     subset: "all",       // all or subset
     count: 10,
-    order: "random",     // random or original
+    order: "original",     // random or original
     advance: "manual",   // manual or auto
     seconds: 3,
     theme: "white",      // white, black or cream
